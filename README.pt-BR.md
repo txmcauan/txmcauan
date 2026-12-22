@@ -1,6 +1,6 @@
 <div align="right">
   <a href="https://github.com/txmcauan">
-    <img src="https://img.shields.io/badge/Idioma-English-1d2021?style=flat-square&labelColor=3c3836" alt="Read in English" />
+    <img src="https://img.shields.io/badge/Switch_to-English-1d2021?style=flat-square&labelColor=3c3836" alt="Switch to English" />
   </a>
 </div>
 

@@ -1,6 +1,6 @@
 <div align="right">
   <a href="./README.pt-BR.md">
-    <img src="https://img.shields.io/badge/Language-Portugu%C3%AAs-1d2021?style=flat-square&labelColor=3c3836" alt="Ler em Português" />
+    <img src="https://img.shields.io/badge/Mudar_para-Portugu%C3%AAs-1d2021?style=flat-square&labelColor=3c3836" alt="Mudar para Português" />
   </a>
 </div>
 
