@@ -6,12 +6,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-pt-dark.svg" />
-  <img src="./assets/header-pt-light.svg" alt="Cauan Teixeira Machado — Engenharia de Computação @ UFS | Ciência e Engenharia de Dados | ML para Design Lógico de Hardware • Home Lab" width="100%" />
+  <img src="./assets/header-pt-light.svg" alt="Cauan Teixeira Machado — Engenharia de Computação @ UFS | Ciência de Dados, Engenharia de Dados & Home Lab" width="100%" />
 </picture>
 
 <br />
 
-Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (**UFS**), com foco em **ciência de dados**, **engenharia de dados** e **pesquisa acadêmica**. Já atuei como presidente da [**LADATA**](https://github.com/ladata-ufs), a Liga Acadêmica de Ciência de Dados da UFS, onde hoje sigo contribuindo como conselheiro. Fora das disciplinas e da pesquisa, passo bastante tempo mexendo com infraestrutura e self-hosting.
+Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (UFS), com foco em ciência de dados, engenharia de dados e pesquisa acadêmica. Já atuei como presidente da [LADATA](https://github.com/ladata-ufs), a Liga Acadêmica de Ciência de Dados da UFS, onde hoje sigo contribuindo como conselheiro. Fora das disciplinas e da pesquisa, passo bastante tempo mexendo com infraestrutura e self-hosting.
 
 ---
 
@@ -44,7 +44,7 @@ Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (
 ![Pandas](https://img.shields.io/badge/Pandas-1d2021?style=flat-square&logo=pandas&logoColor=83a598)
 ![NumPy](https://img.shields.io/badge/NumPy-1d2021?style=flat-square&logo=numpy&logoColor=83a598)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1d2021?style=flat-square&logo=scikitlearn&logoColor=fe8019)
-![Plotly](https://img.shields.io/badge/Plotly-1d2021?style=flat-square&logo=plotly&logoColor=d3869b)
+![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-1d2021?style=flat-square&logo=matplotlib&logoColor=d3869b)
 ![Jupyter](https://img.shields.io/badge/Jupyter-1d2021?style=flat-square&logo=jupyter&logoColor=fe8019)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1d2021?style=flat-square&logo=streamlit&logoColor=fb4934)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d2021?style=flat-square&logo=postgresql&logoColor=83a598)
@@ -66,7 +66,6 @@ Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (
 ![FastAPI](https://img.shields.io/badge/FastAPI-1d2021?style=flat-square&logo=fastapi&logoColor=8ec07c)
 ![C](https://img.shields.io/badge/C-1d2021?style=flat-square&logo=c&logoColor=83a598)
 ![C++](https://img.shields.io/badge/C%2B%2B-1d2021?style=flat-square&logo=cplusplus&logoColor=83a598)
-![Java](https://img.shields.io/badge/Java-1d2021?style=flat-square&logo=openjdk&logoColor=fe8019)
 ![Arduino](https://img.shields.io/badge/Arduino-1d2021?style=flat-square&logo=arduino&logoColor=8ec07c)
 ![ESP32](https://img.shields.io/badge/ESP32-1d2021?style=flat-square&logo=espressif&logoColor=fb4934)
 
