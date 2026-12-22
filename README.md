@@ -26,7 +26,6 @@ I am a Computer Engineering undergraduate at the Federal University of Sergipe (
 - **OAs de Engenharia de Computação para a Educação Básica: Despertando o Interesse Científico e Tecnológico**. Cauan T. Machado, Júlia R. Valverde, Calebe Conceição, Rodolfo B. de B. Garcia. *Anais da XXV Escola Regional de Computação Bahia, Alagoas e Sergipe (ERBASE 2025)*, pp. 488–497. DOI: [`10.5753/erbase.2025.13796`](https://doi.org/10.5753/erbase.2025.13796).
 -->
 
----
 
 ## Trajectory
 
@@ -34,7 +33,6 @@ I am a Computer Engineering undergraduate at the Federal University of Sergipe (
 - **Undergraduate Researcher** — Machine Learning for Hardware Logic Design *(UFS)*
 - **B.Sc. in Computer Engineering** — Universidade Federal de Sergipe *(UFS)*
 
----
 
 ## Tech Stack
 
@@ -79,7 +77,6 @@ I am a Computer Engineering undergraduate at the Federal University of Sergipe (
 | **[Project Name](https://github.com/txmcauan/repo-name)** | `Python` · `PostgreSQL` · `Docker` | Short, factual summary of the problem and technical implementation. |
 -->
 
----
 
 ## Connect
 

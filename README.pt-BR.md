@@ -26,7 +26,6 @@ Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (
 - **OAs de Engenharia de Computação para a Educação Básica: Despertando o Interesse Científico e Tecnológico**. Cauan T. Machado, Júlia R. Valverde, Calebe Conceição, Rodolfo B. de B. Garcia. *Anais da XXV Escola Regional de Computação Bahia, Alagoas e Sergipe (ERBASE 2025)*, pp. 488–497. DOI: [`10.5753/erbase.2025.13796`](https://doi.org/10.5753/erbase.2025.13796).
 -->
 
----
 
 ## Trajetória
 
@@ -34,7 +33,6 @@ Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (
 - **Pesquisador de Graduação** — Machine Learning aplicado a Design Lógico de Hardware *(UFS)*
 - **Graduando em Engenharia de Computação** — Universidade Federal de Sergipe *(UFS)*
 
----
 
 ## Tech Stack
 
@@ -79,7 +77,6 @@ Sou graduando em Engenharia de Computação na Universidade Federal de Sergipe (
 | **[Nome do Projeto](https://github.com/txmcauan/nome-do-repo)** | `Python` · `PostgreSQL` · `Docker` | Resumo direto do problema e da implementação técnica. |
 -->
 
----
 
 ## Contato
 
