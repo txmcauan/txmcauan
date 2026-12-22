@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="174" viewBox="0 0 840 174" role="img" aria-label="Cauan Teixeira Machado — Engenharia de Computação @ UFS">
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="840" height="174" rx="8" ry="8" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Editor background (bg0_hard) -->
+    <rect x="0" y="0" width="840" height="174" fill="#f9f5d7" />
+
+    <!-- Tab bar -->
+    <rect x="0" y="0" width="840" height="32" fill="#f9f5d7" />
+    <line x1="0" y1="32" x2="840" y2="32" stroke="#d5c4a1" stroke-width="1" />
+
+    <!-- Active tab -->
+    <rect x="0" y="0" width="154" height="32" fill="#ebdbb2" />
+    <rect x="0" y="0" width="154" height="2.5" fill="#689d6a" />
+    <line x1="154" y1="0" x2="154" y2="32" stroke="#d5c4a1" stroke-width="1" />
+    <circle cx="17" cy="17" r="3" fill="#076678" />
+    <text x="28" y="21" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#3c3836">README.pt-BR.md</text>
+
+    <!-- Inactive tab -->
+    <line x1="280" y1="0" x2="280" y2="32" stroke="#d5c4a1" stroke-width="1" />
+    <text x="170" y="21" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7c6f64">README.md</text>
+
+    <!-- Gutter line numbers -->
+    <text x="34" y="72" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#bdae93">1</text>
+    <text x="34" y="101" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#bdae93">2</text>
+    <text x="34" y="126" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#bdae93">3</text>
+
+    <!-- Line 1: Markdown heading -->
+    <text x="58" y="72" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#689d6a">#</text>
+    <text x="84" y="72" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#3c3836">Cauan Teixeira Machado</text>
+
+    <!-- Line 2: Animated subtitle (Gruvbox yellow2 + aqua1 cursor) -->
+    
+    <clipPath id="clip-0">
+      <rect x="58" y="82" width="284" height="28">
+        <animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.1900;0.2400;0.8800;0.9700;1" values="284;284;0;0;284;284" />
+      </rect>
+    </clipPath>
+    <g opacity="1">
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2450;0.2451;0.8799;0.8800;1" values="1;1;0;0;1;1" />
+      <text x="58" y="101" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500" fill="#b57614" clip-path="url(#clip-0)">Engenharia de Computação @ UFS</text>
+      <rect x="342" y="86" width="2.2" height="19" fill="#427b58">
+        <animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.1900;0.2400;0.8800;0.9700;1" values="342;342;58;58;342;342" />
+        <animate attributeName="opacity" dur="1.05s" repeatCount="indefinite" calcMode="discrete" values="1;0" />
+      </rect>
+    </g>
+    <clipPath id="clip-1">
+      <rect x="58" y="82" width="0" height="28">
+        <animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.2500;0.3400;0.5200;0.5600;1" values="0;0;274;274;0;0" />
+      </rect>
+    </clipPath>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2499;0.2500;0.5650;0.5651;1" values="0;0;1;1;0;0" />
+      <text x="58" y="101" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500" fill="#b57614" clip-path="url(#clip-1)">Ciência e Engenharia de Dados</text>
+      <rect x="58" y="86" width="2.2" height="19" fill="#427b58">
+        <animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.2500;0.3400;0.5200;0.5600;1" values="58;58;332;332;58;58" />
+        <animate attributeName="opacity" dur="1.05s" repeatCount="indefinite" calcMode="discrete" values="1;0" />
+      </rect>
+    </g>
+    <clipPath id="clip-2">
+      <rect x="58" y="82" width="0" height="28">
+        <animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.5700;0.6700;0.8300;0.8700;1" values="0;0;414;414;0;0" />
+      </rect>
+    </clipPath>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5699;0.5700;0.8750;0.8751;1" values="0;0;1;1;0;0" />
+      <text x="58" y="101" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500" fill="#b57614" clip-path="url(#clip-2)">ML para Design Lógico de Hardware • Home Lab</text>
+      <rect x="58" y="86" width="2.2" height="19" fill="#427b58">
+        <animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.5700;0.6700;0.8300;0.8700;1" values="58;58;472;472;58;58" />
+        <animate attributeName="opacity" dur="1.05s" repeatCount="indefinite" calcMode="discrete" values="1;0" />
+      </rect>
+    </g>
+
+    <!-- Line 3: Muted comment metadata -->
+    <text x="58" y="126" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#7c6f64">// sergipe, brasil  ·  ladata  ·  self-hosting</text>
+
+    <!-- Status bar -->
+    <rect x="0" y="144" width="840" height="30" fill="#f9f5d7" />
+    <line x1="0" y1="144" x2="840" y2="144" stroke="#d5c4a1" stroke-width="1" />
+    <rect x="0" y="144" width="66" height="30" fill="#b16286" />
+    <text x="33" y="163" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#f9f5d7">main</text>
+    <text x="80" y="163" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7c6f64">txmcauan</text>
+    <text x="824" y="163" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7c6f64">gruvbox-light-hard  ·  UTF-8  ·  Markdown</text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="839" height="173" rx="8" ry="8" fill="none" stroke="#d5c4a1" stroke-width="1" />
+</svg>
