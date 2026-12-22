@@ -71,7 +71,7 @@
     <rect x="0" y="144" width="66" height="30" fill="#b16286" />
     <text x="33" y="163" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#ebdbb2">main</text>
     <text x="80" y="163" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a89984">txmcauan</text>
-    <text x="824" y="163" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a89984">gruvbox-dark-hard  ·  UTF-8  ·  Markdown</text>
+    <text x="824" y="163" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a89984">gruvbox-dark-hard</text>
   </g>
 
   <!-- Outer hairline border -->
